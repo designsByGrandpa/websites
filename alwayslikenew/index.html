@@ -137,9 +137,11 @@ dialog .price{font:700 28px/1 var(--hand);color:var(--dot)}
 .close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
 .howto{font-size:13px;color:var(--muted);margin:0}
 @media (prefers-reduced-motion:no-preference){.item{transition:transform .15s ease}.item:hover{transform:translateY(-2px)}}
+.visits{position:fixed;top:10px;right:10px;z-index:1000;background:rgba(10,15,22,.78);color:#fff;font:600 12px/1 var(--body);padding:7px 11px;border-radius:999px;font-variant-numeric:tabular-nums;box-shadow:0 2px 8px rgba(0,0,0,.18)}
 </style>
 </head>
 <body>
+<div class="visits" id="visits" title="Visit counter">Visits: …</div>
 
 
 <header class="sign">
@@ -374,5 +376,8 @@ render();
 })();
 </script>
 
+<script>
+(function(){var el=document.getElementById("visits");fetch("counter.php?hit=1",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){el.textContent="Visits: "+Number(j.count).toLocaleString()}).catch(function(){el.textContent="Visits: —"});})();
+</script>
 </body>
 </html>
