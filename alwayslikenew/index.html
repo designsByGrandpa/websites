@@ -34,6 +34,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 header.sign{background:linear-gradient(120deg,var(--head) 0%,var(--head2) 100%);color:var(--head-ink);border-bottom:1px solid var(--line)}
 header.sign .wrap{padding-block:28px 26px;display:flex;gap:20px 32px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
 .brand{min-width:0}
+.brandrow{display:flex;align-items:center;gap:clamp(10px,2.5vw,18px);margin:6px 0 10px}
+.brandrow h1{margin:0}
+.logo{width:clamp(56px,12vw,110px);height:auto;flex:none;display:block}
 .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);font-weight:700}
 h1{font-family:var(--display);font-variation-settings:"SOFT" 100,"opsz" 96;font-weight:700;letter-spacing:-.01em;font-size:clamp(28px,6.5vw,60px);overflow-wrap:anywhere;line-height:.95;margin:6px 0 10px;text-wrap:balance}
 h1 span{color:var(--rose);font-style:italic;font-weight:600}
@@ -148,7 +151,10 @@ dialog .price{font:700 28px/1 var(--hand);color:var(--dot)}
   <div class="wrap">
     <div class="brand">
       <div class="eyebrow">Pickups are in Clermont, FL · Depop items ship from Depop.com · eBay and Vinted items ship from eBay.com and Vinted.com</div>
-      <h1>AlwaysLikeNew<span>.com</span></h1>
+      <div class="brandrow">
+        <img class="logo" src="logo.png" alt="AlwaysLikeNew.com logo" width="110" height="110">
+        <h1>AlwaysLikeNew<span>.com</span></h1>
+      </div>
       <p class="lede" id="lede">Home decor, electronics, Harley parts, tools and more. Everything here is available now. Tap an item to message me about it on Messenger.</p>
     </div>
     <div class="hbtns">
